@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Fortune Crop</string>
+    <string name="brand_subtitle">Fortune Crop Science • Dealer DMS</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_inventory">Stock</string>
+    <string name="nav_orders">Orders</string>
+    <string name="nav_dealers">Dealers</string>
+    <string name="nav_more">More</string>
+    <string name="status_online">Online</string>
+    <string name="status_offline">Offline Mode</string>
+    <string name="status_syncing">Syncing…</string>
+    <string name="status_pending_sync">%1$d Pending</string>
+    <string name="action_new_order">New Order</string>
+    <string name="action_collect_payment">Collect Pay</string>
+    <string name="action_stock_in">Stock In</string>
+    <string name="action_sync_now">Sync Now</string>
+    <string name="notification_channel_orders">Orders &amp; Invoices</string>
+    <string name="notification_channel_stock">Inventory &amp; Low Stock</string>
+    <string name="notification_channel_payments">Payment Collections</string>
+    <string name="notification_channel_sync">Offline Sync &amp; System</string>
+    <string name="notification_channel_advisory">Crop &amp; Pest Advisories</string>
+    <string name="content_desc_hero_banner">Fortune Crop Science sunrise agricultural terraced fields</string>
+    <string name="content_desc_notifications">Open notifications center</string>
+    <string name="content_desc_sync_status">Open offline sync status and controls</string>
+    <string name="content_desc_crop_care">Crop protection category banner</string>
+    <string name="content_desc_harvest">Crop nutrition and harvest category banner</string>
+    <string name="content_desc_sync_art">Offline sync status illustration</string>
+</resources>

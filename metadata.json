@@ -1,0 +1,6 @@
+{
+  "name": "Fortune Crop",
+  "description": "Fortune Crop Science agro-dealer management system inspired by DealerX DMS with offline support, inventory tracking, invoicing, collections, SR performance, and push notifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
